@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Essentials — Study-friendly E‑commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  
+  <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-label="Student Essentials logo">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M3 7.5L12 3l9 4.5-9 4.5L3 7.5Z" stroke="#1f2937" stroke-width="1.5"/>
+            <path d="M6 10v6.5c0 1.1.9 2 2 2h8" stroke="#1f2937" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h1>Student Essentials</h1>
+      </div>
+      <nav>
+        <a class="link" href="#products">Products</a>
+        <a class="link" href="#story">Our Story</a>
+        <a class="link" href="#bundles">Bundles</a>
+        <a class="link" href="#testimonials">Love</a>
+      </nav>
+      <a href="#products" class="cta">Shop</a>
+    </div>
+  
+<!-- Injected Cart Button -->
+<button id="cartButton" class="cart-btn" aria-label="Open cart" title="Open cart">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+    <path d="M6 6h15l-1.5 9h-12z"></path><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle>
+  </svg>
+  <span id="cartCount" class="badge">0</span>
+</button>
+
+</header>
+
+  <!-- Hero -->
+  <section class="hero container" id="hero">
+    <div>
+      <span class="tag">Made for Those Who Study at 2 A.M.</span>
+      <h2>Your cozy toolkit for surviving college with calm, color, and a plan.</h2>
+      <p>Planners that actually get used, mugs that feel like a hug, totes for the messy days, and stickers for a little dopamine. Built by students, for students.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary" id="shopBtn">Shop Essentials</a>
+        <a href="#story" class="btn btn-ghost">Why we created this</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1600&auto=format&fit=crop" alt="Cozy student desk setup with planner, mug, and laptop"/>
+      <span class="bubble b1"></span>
+      <span class="bubble b2"></span>
+    </div>
+  </section>
+
+  <!-- Featured products -->
+  <section id="products">
+    <div class="container">
+      <h3 class="section-title">Featured Products</h3>
+      <p class="section-sub">Soft pastels, rounded corners, and the kind of stationery that keeps you sane during midterms.</p>
+
+      <div class="grid cols-3">
+        <!-- Planner -->
+        <article class="product">
+          <img src="https://cdn.notonthehighstreet.com/fs/5a/69/f346-958e-4d35-9f13-a4b4dec82730/original_2024-2025-academic-year-wall-planner-your-year-pastel.jpg"/>
+          <div class="meta">
+            <h4>Pastel Semester Planner</h4>
+            <div class="tagline">Plan Better, Stress Less</div>
+            <div class="price-row">
+              <div class="price">₹699</div>
+              <button class="add" data-name="Pastel Semester Planner">Add</button>
+            </div>
+          </div>
+        </article>
+        <!-- Mug -->
+        <article class="product">
+          <img src="https://www.maxphoto.co.uk/media/catalog/product/cache/a2112a15e5165072db3b22495c91a3ca/t/e/tears_of_my_students_-_left_1.jpg" alt="Cozy ceramic mug on desk"/>
+          <div class="meta">
+            <h4>Comfort Mug</h4>
+            <div class="tagline">Warm Sips, Warm Focus</div>
+            <div class="price-row">
+              <div class="price">₹399</div>
+              <button class="add" data-name="Comfort Mug">Add</button>
+            </div>
+          </div>
+        </article>
+        <!-- Tote -->
+        <article class="product">
+          <img src="https://i.pinimg.com/originals/86/2e/e0/862ee039f15d74f7ff54bf4b67cccff2.jpg" alt="Canvas tote bag with hand-drawn icons"/>
+          <div class="meta">
+            <h4>Canvas Tote</h4>
+            <div class="tagline">Carry Calm Everywhere</div>
+            <div class="price-row">
+              <div class="price">₹549</div>
+              <button class="add" data-name="Canvas Tote">Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story">
+    <div class="container story">
+      <div class="story-card">
+        <span class="pill">Why We Created This</span>
+        <h3 class="section-title">We’ve been in those 2 a.m. trenches.</h3>
+        <p class="section-sub">All-nighters before vivas, messy desks, sticky notes everywhere. Student Essentials started as a dorm project to bring calm and color to the chaos.</p>
+        <div class="story-list">
+          <div class="story-item">
+            <i>✓</i>
+            <div><strong>Organize without overwhelm.</strong><br><span class="muted">Layouts designed for real study schedules, not just aesthetics.</span></div>
+          </div>
+          <div class="story-item">
+            <i>★</i>
+            <div><strong>Motivation that feels human.</strong><br><span class="muted">Desk cards and stickers that nudge, not nag.</span></div>
+          </div>
+          <div class="story-item">
+            <i>♡</i>
+            <div><strong>Built by students.</strong><br><span class="muted">Tested in libraries, labs, and late-night canteens.</span></div>
+          </div>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1600&auto=format&fit=crop" alt="Organized desk with planner and pastel stationery" style="border-radius:24px; box-shadow: var(--shadow);"/>
+    </div>
+  </section>
+
+  <!-- Bundles -->
+  <section id="bundles">
+    <div class="container">
+      <h3 class="section-title">Curated Bundles</h3>
+      <p class="section-sub">Handpicked combos to get you through crunch time and your first week on campus.</p>
+
+      <div class="bundle" aria-label="Exam Week Survival Kit">
+        <div>
+          <span class="pill">Exam Week Survival Kit</span>
+          <h3>Stay calm, crush deadlines.</h3>
+          <p class="muted">A focused set for heavy weeks: planner, highlighter stickers, comfort mug, and motivational desk cards. Packed light, works hard.</p>
+          <div class="items">
+            <span class="chip">Semester Planner</span>
+            <span class="chip">Desk Cards (Set of 10)</span>
+            <span class="chip">Comfort Mug</span>
+            <span class="chip">Focus Stickers</span>
+          </div>
+          <div style="margin-top:12px; display:flex; gap:12px; align-items:center">
+            <span class="price" style="font-size:1.15rem">₹1,699</span>
+            <a href="#" class="btn btn-primary">Add Bundle</a>
+          </div>
+        </div>
+        <img src="./image/bundle image.png"/>
+      </div>
+
+      <div style="height:16px"></div>
+
+      <div class="bundle" aria-label="Starter Pack for Freshers">
+        <div>
+          <span class="pill" style="background:var(--peach)">Starter Pack for Freshers</span>
+          <h3>Start semester strong.</h3>
+          <p class="muted">The friendly foundation: pocket planner, tote, sticker sheet, and a desk card set. For timetables, clubs, and day-one jitters.</p>
+          <div class="items">
+            <span class="chip">Pocket Planner</span>
+            <span class="chip">Canvas Tote</span>
+            <span class="chip">Sticker Sheet</span>
+            <span class="chip">Desk Cards (Mini)</span>
+          </div>
+          <div style="margin-top:12px; display:flex; gap:12px; align-items:center">
+            <span class="price" style="font-size:1.15rem">₹1,299</span>
+            <a href="#" class="btn btn-primary">Add Bundle</a>
+          </div>
+        </div>
+        <img src="./image/bundle image 2.png" alt="Freshers starter pack laid out on table" style="border-radius:18px; box-shadow:var(--shadow)"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <div class="container">
+      <h3 class="section-title">What students say</h3>
+      <p class="section-sub">Real voices from late nights and early labs.</p>
+      <div class="testimonials">
+        <div class="tcard">
+          <div class="tmeta">
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=300&auto=format&fit=crop" alt="Student avatar"/>
+            <div>
+              <strong>Lara, CSE</strong>
+              <div class="muted" style="font-size:.9rem">3rd year</div>
+            </div>
+          </div>
+          <p class="tq">The planner pages make sense for project weeks. I finally stopped juggling five apps.</p>
+        </div>
+        <div class="tcard">
+          <div class="tmeta">
+            <img class="avatar" src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=300&auto=format&fit=crop" alt="Student avatar"/>
+            <div>
+              <strong>Aryan, Design</strong>
+              <div class="muted" style="font-size:.9rem">2nd year</div>
+            </div>
+          </div>
+          <p class="tq">Cute without being childish. The desk cards are my tiny cheerleaders during submissions.</p>
+        </div>
+        <div class="tcard">
+          <div class="tmeta">
+            <img class="avatar" src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=300&auto=format&fit=crop" alt="Student avatar"/>
+            <div>
+              <strong>Rohit, ECE</strong>
+              <div class="muted" style="font-size:.9rem">Final year</div>
+            </div>
+          </div>
+          <p class="tq">The Exam Week Kit is legit. Stickers for focus, mug for sanity, planner for the plan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container fgrid">
+      <div>
+        <h4 style="margin:0 0 10px">Join the Student Circle</h4>
+        <p class="muted" style="margin:0 0 12px">Get study tips, drops, and early-bird discounts once a week.</p>
+        <form class="news" id="newsletter">
+          <input type="email" placeholder="Your email" aria-label="Email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+        <div id="newsMsg" class="muted" style="margin-top:8px"></div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul style="list-style:none; padding:0; margin:8px 0 0; display:grid; gap:8px">
+          <li><a href="#products">Shop</a></li>
+          <li><a href="#bundles">Bundles</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Say Hi</h4>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="Twitter / X">X</a>
+        </div>
+      </div>
+    </div>
+    <div class="container" style="padding:0 0 22px; display:flex; justify-content:space-between; align-items:center; gap:10px; border-top:1px solid rgba(229,231,235,.15)">
+      <small class="muted">© <span id="year"></span> Student Essentials</small>
+      <small class="muted">Made with late-night chai</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+<!-- Injected Cart Drawer -->
+<aside id="cartDrawer" aria-hidden="true">
+  <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <div class="drawer-head">
+      <strong id="cartTitle">Your Cart</strong>
+      <button id="closeCart" class="icon-btn" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cartItems" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <div class="row">
+        <span>Subtotal</span>
+        <strong>₹<span id="cartSubtotal">0</span></strong>
+      </div>
+      <button id="checkoutBtn" class="btn btn-primary" style="width:100%">Checkout</button>
+    </div>
+  </div>
+  <div id="overlay" tabindex="-1"></div>
+</aside>
+
+  
+  <script src="cart.js"></script>
+</body>
+</html>
